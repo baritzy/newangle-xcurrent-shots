@@ -6,8 +6,8 @@
   "browser_test": "pass",
   "notes": "pass",
   "page_details": "no drone overlap (geometric check), plain XCURRENT wordmark",
-  "last_updated": "2026-12-02T11:12:33.147Z",
+  "last_updated": "2026-12-02T12:10:00.816Z",
   "notes_details": "27.10 Tzedek zoom notes page: content fact-checked against full transcript by independent agent (13 fixes applied), 16 images all exist and load, 0 em dashes, noindex, no horizontal scroll at 390/500/1280 (Playwright screenshots temp/zoom-2710/qa/)",
-  "automated_coverage_details": "v3 33 images 0 missing; v2 and v1 archived, refs checked",
-  "browser_test_details": "agent-browser 390x844 scrollWidth 390, 0 broken"
+  "automated_coverage_details": "blender previs page 20 images 0 missing, noindex",
+  "browser_test_details": "agent-browser 390x844 scrollWidth 390, 0 broken, video"
 }
